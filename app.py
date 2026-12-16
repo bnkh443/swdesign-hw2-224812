@@ -15,7 +15,7 @@ SEATS = [
 
 @app.get("/health")
 def health():
-    return {"status": "ok", "version": VERSION}
+    return {"status": "fail", "version": VERSION}
 
 @app.get("/seats")
 def seats():
